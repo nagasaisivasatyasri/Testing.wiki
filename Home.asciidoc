@@ -1,0 +1,7 @@
+WHAT IS SOFTWARE TESTING? 
+->Software testing is the process of checking whether the software product meets it requirements or not and also ensure that the product is defect free.
+WHY SOFTWARE TESTING IS NECCESSARY?
+->Lets start by considering 'why software testing is neccessary?'.Can you tell me why?.yeah,ofcourse any human can do mistake,but some mistakes leads to life threating.Human errors can cause a defect or failure at any stage of Sofware Development Lifecycle.
+  * In testing software product is tested before it delivered to client,to ensure quality of system.
+  * software product must be reliable because of testing.
+  * Software product is thoroughly tested, so product must be reliable and also performs high performance operations.
